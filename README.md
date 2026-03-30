@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎂 **Age:** 19.5 Years Old  
+- 🎂 **Age:** 20 Years Old  
 - 🌍 **Nationality:** Italy  
 - 🎓 **Education:** Faculty of Computer Science @ University of Messina *(UNIME)*  
 - 👀 **Profession:** Student & Web Developer  
