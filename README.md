@@ -39,9 +39,6 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=devmirkoo&theme=dark&show_icons=true&hide_border=true&count_private=true" width="48%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=devmirkoo&theme=dark&hide_border=true" width="48%" />
-<br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmirkoo&theme=dark&show_icons=true&hide_border=true&layout=compact" width="60%" style="margin-top: 15px;" />
-
 </div>
 
 ---
