@@ -3,7 +3,7 @@
 # 👋🏼 Hey there! I'm Mirko
 
 <p>
-  <strong>Student & Junior Full-Stack from Italy 🇮🇹</strong><br>
+  <strong>Student & Junior Full-Stack Developer from Italy 🇮🇹</strong><br>
   Currently studying Computer Science @ <em>University of Messina (UNIME)</em>
 </p>
 
@@ -37,8 +37,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=devmirkoo&theme=dark&show_icons=true&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=devmirkoo&theme=dark&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=axoirk&theme=dark&show_icons=true&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=axoirk&theme=dark&hide_border=true" width="48%" />
+
 </div>
 
 ---
@@ -47,8 +48,8 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/devmirko)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/axoirk)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) 
-*(Discord: @devmirko)*
+*(Discord: @axoirk)*
 
 </div>
