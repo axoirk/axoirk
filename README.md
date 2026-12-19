@@ -1,55 +1,29 @@
 <div align="center">
 
-# 👋🏼 Hey there! I'm Mirko
+# Mirko
 
-<p>
-  <strong>Student & Junior Full-Stack Developer from Italy 🇮🇹</strong><br>
-  Currently studying Computer Science @ <em>University of Messina (UNIME)</em>
-</p>
+**Junior Full-Stack Developer**
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎂 **Age:** 20
-- ✨ **Interests:** Graphic Design, Streaming, Networking
-- 🎓 **Certifications:** CISCO Network Academy *(IT Essentials, CCNA Routing & Switching, CCNAv7)*
-
----
-
-## 🚀 Tech Stack & Tools
-
-<div align="center">
-
-### Skills
-[![My Skills](https://skillicons.dev/icons?i=ts,java,lua,c,py,nodejs,nextjs,tailwind,react,docker,mysql)](https://skillicons.dev)
-
-### Tools
-[![My Tools](https://skillicons.dev/icons?i=vscode,git,postman)](https://skillicons.dev)
+Computer Science student at the University of Messina (UniME), Italy
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=axoirk&theme=dark&show_icons=true&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=axoirk&theme=dark&hide_border=true" width="48%" />
+### Stack
 
-</div>
+[![Stack](https://skillicons.dev/icons?i=ts,nextjs,nodejs,mysql,lua,java,docker&perline=7)](https://skillicons.dev)
 
----
+### Cisco Networking Academy
 
-## 🌐 Connect with Me
+![CCNA R&S](https://img.shields.io/badge/-CCNA%20Routing%20%26%20Switching-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![CCNA SRWE](https://img.shields.io/badge/-CCNA%20Switching%2C%20Routing%20%26%20Wireless%20Essentials-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
-<div align="center">
+### Contact
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/axoirk)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) 
-*(Discord: @axoirk)*
+[![Portfolio](https://img.shields.io/badge/Portfolio-axoirk.dev-1F6FEB?style=flat-square)](https://axoirk.dev)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/axoirk)
+![Discord](https://img.shields.io/badge/Discord-%40axoirk-5865F2?style=flat-square&logo=discord&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@axoirk.dev)
 
 </div>
